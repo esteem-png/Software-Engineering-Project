@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="TOP_CENTER"
+      spacing="10.0"
+      prefHeight="800.0"
+      prefWidth="1000.0"
+      xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.coursedashboard.AddCourseController">
+
+    <padding>
+        <Insets top="20.0" />
+    </padding>
+
+    <children>
+
+        <!-- TITLE -->
+        <Label text="Add New Course">
+            <font>
+                <Font name="System Bold" size="45.0" />
+            </font>
+        </Label>
+
+        <!-- COURSE NAME -->
+        <Label text="Course Name">
+            <font><Font size="18.0" /></font>
+        </Label>
+        <TextField fx:id="courseNameField" promptText="Enter Course Name" />
+
+        <!-- COURSE CODE -->
+        <Label text="Course Code">
+            <font><Font size="18.0" /></font>
+        </Label>
+        <TextField fx:id="courseCodeField" promptText="Enter Course Code" />
+
+        <!-- SECTION -->
+        <Label text="Section">
+            <font><Font size="18.0" /></font>
+        </Label>
+        <TextField fx:id="sectionField" promptText="Enter Section" />
+
+        <!-- SCHEDULE -->
+        <Label text="Scheduled Meeting Times">
+            <font><Font size="18.0" /></font>
+        </Label>
+        <TextField fx:id="scheduleField" promptText="e.g. Mon/Wed 10:00AM" />
+
+        <!-- ROOM -->
+        <Label text="Room">
+            <font><Font size="18.0" /></font>
+        </Label>
+        <TextField fx:id="roomField" promptText="Enter Room Number" />
+
+        <!-- SEMESTER -->
+        <Label text="Semester">
+            <font><Font size="18.0" /></font>
+        </Label>
+        <TextField fx:id="semesterField" promptText="e.g. Fall 2026" />
+
+        <!-- CAPACITY -->
+        <Label text="Capacity">
+            <font><Font size="18.0" /></font>
+        </Label>
+        <TextField fx:id="capacityField" promptText="Enter Max Capacity" />
+
+        <!-- DESCRIPTION -->
+        <Label text="Description">
+            <font><Font size="18.0" /></font>
+        </Label>
+        <TextArea fx:id="descriptionField"
+                  prefHeight="100.0"
+                  prefWidth="800.0"
+                  promptText="Enter Course Description" />
+
+        <!-- BUTTONS -->
+        <HBox spacing="20" alignment="CENTER">
+
+            <Button fx:id="cancelButton"
+                    text="CANCEL"
+                    prefWidth="120"
+                    onAction="#handleCancel" />
+
+            <Button fx:id="saveButton"
+                    text="SAVE"
+                    prefWidth="120"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white;"
+                    onAction="#handleSave" />
+
+        </HBox>
+
+    </children>
+</VBox>
